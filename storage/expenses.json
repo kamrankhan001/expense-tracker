@@ -1,0 +1,2297 @@
+[
+  {
+    "id": 1,
+    "title": "Monthly Salary",
+    "amount": 51339,
+    "date": "2025-01-02",
+    "type": "income",
+    "category": "Salary",
+    "icon": "💰"
+  },
+  {
+    "id": 8,
+    "title": "Sales Shopping",
+    "amount": -3035,
+    "date": "2025-01-03",
+    "type": "expense",
+    "category": "Clothing",
+    "icon": "💸"
+  },
+  {
+    "id": 12,
+    "title": "Car Insurance",
+    "amount": -4185,
+    "date": "2025-01-03",
+    "type": "expense",
+    "category": "Insurance",
+    "icon": "💸"
+  },
+  {
+    "id": 4,
+    "title": "Cable TV",
+    "amount": -1894,
+    "date": "2025-01-04",
+    "type": "expense",
+    "category": "Bills",
+    "icon": "💸"
+  },
+  {
+    "id": 17,
+    "title": "Gadget",
+    "amount": -4112,
+    "date": "2025-01-05",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 7,
+    "title": "Gadget",
+    "amount": -3602,
+    "date": "2025-01-06",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 5,
+    "title": "Donation",
+    "amount": -828,
+    "date": "2025-01-11",
+    "type": "expense",
+    "category": "Charity / Donations",
+    "icon": "💸"
+  },
+  {
+    "id": 22,
+    "title": "Miscellaneous",
+    "amount": -3117,
+    "date": "2025-01-11",
+    "type": "expense",
+    "category": "Other",
+    "icon": "💸"
+  },
+  {
+    "id": 3,
+    "title": "Street Food",
+    "amount": -1095,
+    "date": "2025-01-12",
+    "type": "expense",
+    "category": "Food",
+    "icon": "💸"
+  },
+  {
+    "id": 2,
+    "title": "Freelance Project",
+    "amount": 5607,
+    "date": "2025-01-15",
+    "type": "income",
+    "category": "Freelance",
+    "icon": "💰"
+  },
+  {
+    "id": 24,
+    "title": "Taxi Ride",
+    "amount": -1504,
+    "date": "2025-01-15",
+    "type": "expense",
+    "category": "Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 10,
+    "title": "Supermarket Run",
+    "amount": -500,
+    "date": "2025-01-16",
+    "type": "expense",
+    "category": "Grocery",
+    "icon": "💸"
+  },
+  {
+    "id": 19,
+    "title": "Equipment",
+    "amount": -1580,
+    "date": "2025-01-16",
+    "type": "expense",
+    "category": "Gym / Fitness",
+    "icon": "💸"
+  },
+  {
+    "id": 11,
+    "title": "Netflix",
+    "amount": -2460,
+    "date": "2025-01-17",
+    "type": "expense",
+    "category": "Subscriptions",
+    "icon": "💸"
+  },
+  {
+    "id": 14,
+    "title": "Public Transport",
+    "amount": -2814,
+    "date": "2025-01-17",
+    "type": "expense",
+    "category": "Public Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 18,
+    "title": "Unknown Expense",
+    "amount": -4989,
+    "date": "2025-01-17",
+    "type": "expense",
+    "category": "Other",
+    "icon": "💸"
+  },
+  {
+    "id": 16,
+    "title": "Gas Bill",
+    "amount": -3655,
+    "date": "2025-01-18",
+    "type": "expense",
+    "category": "Utilities",
+    "icon": "💸"
+  },
+  {
+    "id": 23,
+    "title": "Diesel",
+    "amount": -856,
+    "date": "2025-01-18",
+    "type": "expense",
+    "category": "Transportation Fuel",
+    "icon": "💸"
+  },
+  {
+    "id": 13,
+    "title": "Phone Bill",
+    "amount": -1362,
+    "date": "2025-01-19",
+    "type": "expense",
+    "category": "Bills",
+    "icon": "💸"
+  },
+  {
+    "id": 6,
+    "title": "Vitamins",
+    "amount": -2776,
+    "date": "2025-01-20",
+    "type": "expense",
+    "category": "Health",
+    "icon": "💸"
+  },
+  {
+    "id": 9,
+    "title": "Public Transport",
+    "amount": -2333,
+    "date": "2025-01-20",
+    "type": "expense",
+    "category": "Public Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 15,
+    "title": "Petrol",
+    "amount": -1157,
+    "date": "2025-01-20",
+    "type": "expense",
+    "category": "Transportation Fuel",
+    "icon": "💸"
+  },
+  {
+    "id": 20,
+    "title": "Car Insurance",
+    "amount": -4482,
+    "date": "2025-01-22",
+    "type": "expense",
+    "category": "Insurance",
+    "icon": "💸"
+  },
+  {
+    "id": 25,
+    "title": "Rickshaw",
+    "amount": -1117,
+    "date": "2025-01-23",
+    "type": "expense",
+    "category": "Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 21,
+    "title": "Tour Guide",
+    "amount": -801,
+    "date": "2025-01-24",
+    "type": "expense",
+    "category": "Travel",
+    "icon": "💸"
+  },
+  {
+    "id": 26,
+    "title": "Monthly Salary",
+    "amount": 52365,
+    "date": "2025-02-02",
+    "type": "income",
+    "category": "Salary",
+    "icon": "💰"
+  },
+  {
+    "id": 35,
+    "title": "Pizza Night",
+    "amount": -787,
+    "date": "2025-02-04",
+    "type": "expense",
+    "category": "Dining Out",
+    "icon": "💸"
+  },
+  {
+    "id": 41,
+    "title": "Weekly Groceries",
+    "amount": -2473,
+    "date": "2025-02-04",
+    "type": "expense",
+    "category": "Grocery",
+    "icon": "💸"
+  },
+  {
+    "id": 30,
+    "title": "Public Transport",
+    "amount": -4757,
+    "date": "2025-02-05",
+    "type": "expense",
+    "category": "Public Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 39,
+    "title": "Brunch",
+    "amount": -2568,
+    "date": "2025-02-06",
+    "type": "expense",
+    "category": "Dining Out",
+    "icon": "💸"
+  },
+  {
+    "id": 29,
+    "title": "Car Insurance",
+    "amount": -2655,
+    "date": "2025-02-07",
+    "type": "expense",
+    "category": "Insurance",
+    "icon": "💸"
+  },
+  {
+    "id": 37,
+    "title": "Tutorial",
+    "amount": -898,
+    "date": "2025-02-08",
+    "type": "expense",
+    "category": "Education",
+    "icon": "💸"
+  },
+  {
+    "id": 28,
+    "title": "Gas Bill",
+    "amount": -2207,
+    "date": "2025-02-10",
+    "type": "expense",
+    "category": "Utilities",
+    "icon": "💸"
+  },
+  {
+    "id": 33,
+    "title": "Dog Food",
+    "amount": -1078,
+    "date": "2025-02-10",
+    "type": "expense",
+    "category": "Pet Care",
+    "icon": "💸"
+  },
+  {
+    "id": 45,
+    "title": "Lab Test",
+    "amount": -213,
+    "date": "2025-02-11",
+    "type": "expense",
+    "category": "Medical Expenses",
+    "icon": "💸"
+  },
+  {
+    "id": 34,
+    "title": "Minor Repair",
+    "amount": -2668,
+    "date": "2025-02-13",
+    "type": "expense",
+    "category": "Home",
+    "icon": "💸"
+  },
+  {
+    "id": 38,
+    "title": "Movie Tickets",
+    "amount": -1355,
+    "date": "2025-02-13",
+    "type": "expense",
+    "category": "Entertainment",
+    "icon": "💸"
+  },
+  {
+    "id": 27,
+    "title": "Phone Bill",
+    "amount": -1794,
+    "date": "2025-02-15",
+    "type": "expense",
+    "category": "Bills",
+    "icon": "💸"
+  },
+  {
+    "id": 43,
+    "title": "Movie Tickets",
+    "amount": -3135,
+    "date": "2025-02-15",
+    "type": "expense",
+    "category": "Entertainment",
+    "icon": "💸"
+  },
+  {
+    "id": 47,
+    "title": "Sales Shopping",
+    "amount": -2846,
+    "date": "2025-02-16",
+    "type": "expense",
+    "category": "Clothing",
+    "icon": "💸"
+  },
+  {
+    "id": 40,
+    "title": "Gardening",
+    "amount": -4437,
+    "date": "2025-02-17",
+    "type": "expense",
+    "category": "Home",
+    "icon": "💸"
+  },
+  {
+    "id": 31,
+    "title": "Decor",
+    "amount": -4609,
+    "date": "2025-02-18",
+    "type": "expense",
+    "category": "Household Items",
+    "icon": "💸"
+  },
+  {
+    "id": 42,
+    "title": "Rent Payment",
+    "amount": -4522,
+    "date": "2025-02-22",
+    "type": "expense",
+    "category": "Home",
+    "icon": "💸"
+  },
+  {
+    "id": 32,
+    "title": "Electric Bill",
+    "amount": -4134,
+    "date": "2025-02-24",
+    "type": "expense",
+    "category": "Utilities",
+    "icon": "💸"
+  },
+  {
+    "id": 36,
+    "title": "Skill Building Fund",
+    "amount": -1179,
+    "date": "2025-02-24",
+    "type": "expense",
+    "category": "Charity / Donations",
+    "icon": "💸"
+  },
+  {
+    "id": 44,
+    "title": "Skill Building Fund",
+    "amount": -1475,
+    "date": "2025-02-25",
+    "type": "expense",
+    "category": "Charity / Donations",
+    "icon": "💸"
+  },
+  {
+    "id": 46,
+    "title": "Books",
+    "amount": -442,
+    "date": "2025-02-25",
+    "type": "expense",
+    "category": "Education",
+    "icon": "💸"
+  },
+  {
+    "id": 48,
+    "title": "Monthly Salary",
+    "amount": 54589,
+    "date": "2025-03-02",
+    "type": "income",
+    "category": "Salary",
+    "icon": "💰"
+  },
+  {
+    "id": 50,
+    "title": "Checkup Fee",
+    "amount": -411,
+    "date": "2025-03-03",
+    "type": "expense",
+    "category": "Medical Expenses",
+    "icon": "💸"
+  },
+  {
+    "id": 52,
+    "title": "Public Transport",
+    "amount": -2643,
+    "date": "2025-03-05",
+    "type": "expense",
+    "category": "Public Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 55,
+    "title": "Coffee",
+    "amount": -842,
+    "date": "2025-03-06",
+    "type": "expense",
+    "category": "Food",
+    "icon": "💸"
+  },
+  {
+    "id": 63,
+    "title": "Restaurant Dinner",
+    "amount": -4806,
+    "date": "2025-03-07",
+    "type": "expense",
+    "category": "Dining Out",
+    "icon": "💸"
+  },
+  {
+    "id": 64,
+    "title": "Diesel",
+    "amount": -4532,
+    "date": "2025-03-07",
+    "type": "expense",
+    "category": "Transportation Fuel",
+    "icon": "💸"
+  },
+  {
+    "id": 54,
+    "title": "Internet Bill",
+    "amount": -3315,
+    "date": "2025-03-09",
+    "type": "expense",
+    "category": "Bills",
+    "icon": "💸"
+  },
+  {
+    "id": 53,
+    "title": "Water Bill",
+    "amount": -3586,
+    "date": "2025-03-14",
+    "type": "expense",
+    "category": "Utilities",
+    "icon": "💸"
+  },
+  {
+    "id": 49,
+    "title": "Freelance Project",
+    "amount": 8344,
+    "date": "2025-03-15",
+    "type": "income",
+    "category": "Freelance",
+    "icon": "💰"
+  },
+  {
+    "id": 60,
+    "title": "Home Decor",
+    "amount": -3400,
+    "date": "2025-03-16",
+    "type": "expense",
+    "category": "Shopping",
+    "icon": "💸"
+  },
+  {
+    "id": 51,
+    "title": "Software",
+    "amount": -4753,
+    "date": "2025-03-17",
+    "type": "expense",
+    "category": "Subscriptions",
+    "icon": "💸"
+  },
+  {
+    "id": 59,
+    "title": "Gas Bill",
+    "amount": -2461,
+    "date": "2025-03-17",
+    "type": "expense",
+    "category": "Utilities",
+    "icon": "💸"
+  },
+  {
+    "id": 65,
+    "title": "Skill Building Fund",
+    "amount": -1001,
+    "date": "2025-03-21",
+    "type": "expense",
+    "category": "Charity / Donations",
+    "icon": "💸"
+  },
+  {
+    "id": 61,
+    "title": "Winter Coat",
+    "amount": -538,
+    "date": "2025-03-23",
+    "type": "expense",
+    "category": "Clothing",
+    "icon": "💸"
+  },
+  {
+    "id": 57,
+    "title": "Sales Shopping",
+    "amount": -3377,
+    "date": "2025-03-25",
+    "type": "expense",
+    "category": "Clothing",
+    "icon": "💸"
+  },
+  {
+    "id": 62,
+    "title": "Cleaning Supplies",
+    "amount": -3532,
+    "date": "2025-03-26",
+    "type": "expense",
+    "category": "Household Items",
+    "icon": "💸"
+  },
+  {
+    "id": 56,
+    "title": "Checkup Fee",
+    "amount": -1974,
+    "date": "2025-03-27",
+    "type": "expense",
+    "category": "Medical Expenses",
+    "icon": "💸"
+  },
+  {
+    "id": 58,
+    "title": "Cleaning Supplies",
+    "amount": -1102,
+    "date": "2025-03-27",
+    "type": "expense",
+    "category": "Household Items",
+    "icon": "💸"
+  },
+  {
+    "id": 66,
+    "title": "Monthly Salary",
+    "amount": 53087,
+    "date": "2025-04-02",
+    "type": "income",
+    "category": "Salary",
+    "icon": "💰"
+  },
+  {
+    "id": 80,
+    "title": "Tutorial",
+    "amount": -4349,
+    "date": "2025-04-03",
+    "type": "expense",
+    "category": "Education",
+    "icon": "💸"
+  },
+  {
+    "id": 82,
+    "title": "Coffee",
+    "amount": -1743,
+    "date": "2025-04-03",
+    "type": "expense",
+    "category": "Food",
+    "icon": "💸"
+  },
+  {
+    "id": 84,
+    "title": "Charger",
+    "amount": -1123,
+    "date": "2025-04-04",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 87,
+    "title": "Video Game",
+    "amount": -3202,
+    "date": "2025-04-05",
+    "type": "expense",
+    "category": "Entertainment",
+    "icon": "💸"
+  },
+  {
+    "id": 83,
+    "title": "Misc Shopping",
+    "amount": -2138,
+    "date": "2025-04-06",
+    "type": "expense",
+    "category": "Shopping",
+    "icon": "💸"
+  },
+  {
+    "id": 75,
+    "title": "Skill Building Fund",
+    "amount": -931,
+    "date": "2025-04-07",
+    "type": "expense",
+    "category": "Charity / Donations",
+    "icon": "💸"
+  },
+  {
+    "id": 86,
+    "title": "Gadget",
+    "amount": -512,
+    "date": "2025-04-09",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 71,
+    "title": "Cable TV",
+    "amount": -3668,
+    "date": "2025-04-12",
+    "type": "expense",
+    "category": "Bills",
+    "icon": "💸"
+  },
+  {
+    "id": 72,
+    "title": "Public Transport",
+    "amount": -3413,
+    "date": "2025-04-13",
+    "type": "expense",
+    "category": "Public Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 85,
+    "title": "Movie Tickets",
+    "amount": -3081,
+    "date": "2025-04-13",
+    "type": "expense",
+    "category": "Entertainment",
+    "icon": "💸"
+  },
+  {
+    "id": 67,
+    "title": "Miscellaneous",
+    "amount": -1894,
+    "date": "2025-04-17",
+    "type": "expense",
+    "category": "Other",
+    "icon": "💸"
+  },
+  {
+    "id": 70,
+    "title": "Amazon Prime",
+    "amount": -1695,
+    "date": "2025-04-17",
+    "type": "expense",
+    "category": "Subscriptions",
+    "icon": "💸"
+  },
+  {
+    "id": 79,
+    "title": "Supermarket Run",
+    "amount": -3678,
+    "date": "2025-04-17",
+    "type": "expense",
+    "category": "Grocery",
+    "icon": "💸"
+  },
+  {
+    "id": 69,
+    "title": "Miscellaneous",
+    "amount": -438,
+    "date": "2025-04-20",
+    "type": "expense",
+    "category": "Other",
+    "icon": "💸"
+  },
+  {
+    "id": 81,
+    "title": "Decor",
+    "amount": -4655,
+    "date": "2025-04-20",
+    "type": "expense",
+    "category": "Household Items",
+    "icon": "💸"
+  },
+  {
+    "id": 77,
+    "title": "Lab Test",
+    "amount": -3557,
+    "date": "2025-04-21",
+    "type": "expense",
+    "category": "Medical Expenses",
+    "icon": "💸"
+  },
+  {
+    "id": 73,
+    "title": "Health Insurance",
+    "amount": -2863,
+    "date": "2025-04-22",
+    "type": "expense",
+    "category": "Insurance",
+    "icon": "💸"
+  },
+  {
+    "id": 78,
+    "title": "Sales Shopping",
+    "amount": -3233,
+    "date": "2025-04-22",
+    "type": "expense",
+    "category": "Clothing",
+    "icon": "💸"
+  },
+  {
+    "id": 76,
+    "title": "Rickshaw",
+    "amount": -2963,
+    "date": "2025-04-23",
+    "type": "expense",
+    "category": "Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 74,
+    "title": "Equipment",
+    "amount": -2334,
+    "date": "2025-04-24",
+    "type": "expense",
+    "category": "Gym / Fitness",
+    "icon": "💸"
+  },
+  {
+    "id": 68,
+    "title": "Tutorial",
+    "amount": -3803,
+    "date": "2025-04-25",
+    "type": "expense",
+    "category": "Education",
+    "icon": "💸"
+  },
+  {
+    "id": 88,
+    "title": "Monthly Salary",
+    "amount": 52151,
+    "date": "2025-05-02",
+    "type": "income",
+    "category": "Salary",
+    "icon": "💰"
+  },
+  {
+    "id": 94,
+    "title": "Cafe Visit",
+    "amount": -947,
+    "date": "2025-05-05",
+    "type": "expense",
+    "category": "Dining Out",
+    "icon": "💸"
+  },
+  {
+    "id": 95,
+    "title": "Gas Bill",
+    "amount": -1654,
+    "date": "2025-05-05",
+    "type": "expense",
+    "category": "Utilities",
+    "icon": "💸"
+  },
+  {
+    "id": 102,
+    "title": "Amazon Prime",
+    "amount": -3403,
+    "date": "2025-05-05",
+    "type": "expense",
+    "category": "Subscriptions",
+    "icon": "💸"
+  },
+  {
+    "id": 96,
+    "title": "Charger",
+    "amount": -712,
+    "date": "2025-05-06",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 105,
+    "title": "Lab Test",
+    "amount": -879,
+    "date": "2025-05-07",
+    "type": "expense",
+    "category": "Medical Expenses",
+    "icon": "💸"
+  },
+  {
+    "id": 89,
+    "title": "Mobile Accessory",
+    "amount": -4530,
+    "date": "2025-05-08",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 101,
+    "title": "Brunch",
+    "amount": -1620,
+    "date": "2025-05-10",
+    "type": "expense",
+    "category": "Dining Out",
+    "icon": "💸"
+  },
+  {
+    "id": 103,
+    "title": "Equipment",
+    "amount": -3806,
+    "date": "2025-05-12",
+    "type": "expense",
+    "category": "Gym / Fitness",
+    "icon": "💸"
+  },
+  {
+    "id": 91,
+    "title": "Miscellaneous",
+    "amount": -1150,
+    "date": "2025-05-16",
+    "type": "expense",
+    "category": "Other",
+    "icon": "💸"
+  },
+  {
+    "id": 100,
+    "title": "Lunch",
+    "amount": -1930,
+    "date": "2025-05-20",
+    "type": "expense",
+    "category": "Food",
+    "icon": "💸"
+  },
+  {
+    "id": 92,
+    "title": "Equipment",
+    "amount": -3738,
+    "date": "2025-05-21",
+    "type": "expense",
+    "category": "Gym / Fitness",
+    "icon": "💸"
+  },
+  {
+    "id": 93,
+    "title": "Sales Shopping",
+    "amount": -2778,
+    "date": "2025-05-21",
+    "type": "expense",
+    "category": "Clothing",
+    "icon": "💸"
+  },
+  {
+    "id": 99,
+    "title": "Charger",
+    "amount": -1353,
+    "date": "2025-05-21",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 106,
+    "title": "Hotel Stay",
+    "amount": -4840,
+    "date": "2025-05-22",
+    "type": "expense",
+    "category": "Travel",
+    "icon": "💸"
+  },
+  {
+    "id": 98,
+    "title": "Gadget",
+    "amount": -4893,
+    "date": "2025-05-23",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 104,
+    "title": "Petrol",
+    "amount": -373,
+    "date": "2025-05-23",
+    "type": "expense",
+    "category": "Transportation Fuel",
+    "icon": "💸"
+  },
+  {
+    "id": 90,
+    "title": "Daily Essentials",
+    "amount": -2806,
+    "date": "2025-05-25",
+    "type": "expense",
+    "category": "Grocery",
+    "icon": "💸"
+  },
+  {
+    "id": 97,
+    "title": "Pizza Night",
+    "amount": -2981,
+    "date": "2025-05-25",
+    "type": "expense",
+    "category": "Dining Out",
+    "icon": "💸"
+  },
+  {
+    "id": 107,
+    "title": "Monthly Salary",
+    "amount": 52045,
+    "date": "2025-06-02",
+    "type": "income",
+    "category": "Salary",
+    "icon": "💰"
+  },
+  {
+    "id": 121,
+    "title": "Donation",
+    "amount": -4642,
+    "date": "2025-06-03",
+    "type": "expense",
+    "category": "Charity / Donations",
+    "icon": "💸"
+  },
+  {
+    "id": 131,
+    "title": "Spotify",
+    "amount": -4798,
+    "date": "2025-06-03",
+    "type": "expense",
+    "category": "Subscriptions",
+    "icon": "💸"
+  },
+  {
+    "id": 118,
+    "title": "Brunch",
+    "amount": -1502,
+    "date": "2025-06-05",
+    "type": "expense",
+    "category": "Dining Out",
+    "icon": "💸"
+  },
+  {
+    "id": 108,
+    "title": "Charger",
+    "amount": -3398,
+    "date": "2025-06-06",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 124,
+    "title": "Kitchenware",
+    "amount": -4902,
+    "date": "2025-06-06",
+    "type": "expense",
+    "category": "Household Items",
+    "icon": "💸"
+  },
+  {
+    "id": 130,
+    "title": "Donation",
+    "amount": -3002,
+    "date": "2025-06-07",
+    "type": "expense",
+    "category": "Charity / Donations",
+    "icon": "💸"
+  },
+  {
+    "id": 110,
+    "title": "Gas Bill",
+    "amount": -1399,
+    "date": "2025-06-08",
+    "type": "expense",
+    "category": "Utilities",
+    "icon": "💸"
+  },
+  {
+    "id": 111,
+    "title": "Skill Building Fund",
+    "amount": -1048,
+    "date": "2025-06-08",
+    "type": "expense",
+    "category": "Charity / Donations",
+    "icon": "💸"
+  },
+  {
+    "id": 120,
+    "title": "Diesel",
+    "amount": -977,
+    "date": "2025-06-08",
+    "type": "expense",
+    "category": "Transportation Fuel",
+    "icon": "💸"
+  },
+  {
+    "id": 123,
+    "title": "Charger",
+    "amount": -300,
+    "date": "2025-06-09",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 115,
+    "title": "Vitamins",
+    "amount": -3782,
+    "date": "2025-06-10",
+    "type": "expense",
+    "category": "Health",
+    "icon": "💸"
+  },
+  {
+    "id": 129,
+    "title": "Rent Payment",
+    "amount": -3795,
+    "date": "2025-06-12",
+    "type": "expense",
+    "category": "Home",
+    "icon": "💸"
+  },
+  {
+    "id": 117,
+    "title": "Restaurant Dinner",
+    "amount": -513,
+    "date": "2025-06-13",
+    "type": "expense",
+    "category": "Dining Out",
+    "icon": "💸"
+  },
+  {
+    "id": 109,
+    "title": "Stationery",
+    "amount": -2474,
+    "date": "2025-06-14",
+    "type": "expense",
+    "category": "Shopping",
+    "icon": "💸"
+  },
+  {
+    "id": 125,
+    "title": "Gardening",
+    "amount": -3744,
+    "date": "2025-06-14",
+    "type": "expense",
+    "category": "Home",
+    "icon": "💸"
+  },
+  {
+    "id": 112,
+    "title": "Bus Fare",
+    "amount": -2962,
+    "date": "2025-06-15",
+    "type": "expense",
+    "category": "Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 116,
+    "title": "Winter Coat",
+    "amount": -2580,
+    "date": "2025-06-16",
+    "type": "expense",
+    "category": "Clothing",
+    "icon": "💸"
+  },
+  {
+    "id": 126,
+    "title": "Misc Shopping",
+    "amount": -1443,
+    "date": "2025-06-18",
+    "type": "expense",
+    "category": "Shopping",
+    "icon": "💸"
+  },
+  {
+    "id": 127,
+    "title": "Medicine",
+    "amount": -1710,
+    "date": "2025-06-18",
+    "type": "expense",
+    "category": "Health",
+    "icon": "💸"
+  },
+  {
+    "id": 114,
+    "title": "Diesel",
+    "amount": -987,
+    "date": "2025-06-19",
+    "type": "expense",
+    "category": "Transportation Fuel",
+    "icon": "💸"
+  },
+  {
+    "id": 119,
+    "title": "Gardening",
+    "amount": -1749,
+    "date": "2025-06-19",
+    "type": "expense",
+    "category": "Home",
+    "icon": "💸"
+  },
+  {
+    "id": 122,
+    "title": "Tour Guide",
+    "amount": -3960,
+    "date": "2025-06-21",
+    "type": "expense",
+    "category": "Travel",
+    "icon": "💸"
+  },
+  {
+    "id": 113,
+    "title": "Movie Tickets",
+    "amount": -1126,
+    "date": "2025-06-23",
+    "type": "expense",
+    "category": "Entertainment",
+    "icon": "💸"
+  },
+  {
+    "id": 128,
+    "title": "Mobile Accessory",
+    "amount": -2913,
+    "date": "2025-06-23",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 132,
+    "title": "Monthly Salary",
+    "amount": 54710,
+    "date": "2025-07-02",
+    "type": "income",
+    "category": "Salary",
+    "icon": "💰"
+  },
+  {
+    "id": 144,
+    "title": "Donation",
+    "amount": -3771,
+    "date": "2025-07-05",
+    "type": "expense",
+    "category": "Charity / Donations",
+    "icon": "💸"
+  },
+  {
+    "id": 146,
+    "title": "CNG",
+    "amount": -1268,
+    "date": "2025-07-05",
+    "type": "expense",
+    "category": "Transportation Fuel",
+    "icon": "💸"
+  },
+  {
+    "id": 135,
+    "title": "Hotel Stay",
+    "amount": -2327,
+    "date": "2025-07-07",
+    "type": "expense",
+    "category": "Travel",
+    "icon": "💸"
+  },
+  {
+    "id": 147,
+    "title": "Diesel",
+    "amount": -3133,
+    "date": "2025-07-07",
+    "type": "expense",
+    "category": "Transportation Fuel",
+    "icon": "💸"
+  },
+  {
+    "id": 152,
+    "title": "Checkup Fee",
+    "amount": -4734,
+    "date": "2025-07-08",
+    "type": "expense",
+    "category": "Medical Expenses",
+    "icon": "💸"
+  },
+  {
+    "id": 143,
+    "title": "Flight Booking",
+    "amount": -1933,
+    "date": "2025-07-09",
+    "type": "expense",
+    "category": "Travel",
+    "icon": "💸"
+  },
+  {
+    "id": 145,
+    "title": "Cat Treat",
+    "amount": -1741,
+    "date": "2025-07-09",
+    "type": "expense",
+    "category": "Pet Care",
+    "icon": "💸"
+  },
+  {
+    "id": 154,
+    "title": "Mobile Accessory",
+    "amount": -1076,
+    "date": "2025-07-09",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 133,
+    "title": "Freelance Project",
+    "amount": 5290,
+    "date": "2025-07-15",
+    "type": "income",
+    "category": "Freelance",
+    "icon": "💰"
+  },
+  {
+    "id": 138,
+    "title": "Gadget",
+    "amount": -2126,
+    "date": "2025-07-15",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 140,
+    "title": "Pizza Night",
+    "amount": -2641,
+    "date": "2025-07-16",
+    "type": "expense",
+    "category": "Dining Out",
+    "icon": "💸"
+  },
+  {
+    "id": 153,
+    "title": "Flight Booking",
+    "amount": -848,
+    "date": "2025-07-16",
+    "type": "expense",
+    "category": "Travel",
+    "icon": "💸"
+  },
+  {
+    "id": 134,
+    "title": "Video Game",
+    "amount": -4392,
+    "date": "2025-07-18",
+    "type": "expense",
+    "category": "Entertainment",
+    "icon": "💸"
+  },
+  {
+    "id": 142,
+    "title": "Vegetables",
+    "amount": -3879,
+    "date": "2025-07-19",
+    "type": "expense",
+    "category": "Grocery",
+    "icon": "💸"
+  },
+  {
+    "id": 149,
+    "title": "Lab Test",
+    "amount": -3128,
+    "date": "2025-07-20",
+    "type": "expense",
+    "category": "Medical Expenses",
+    "icon": "💸"
+  },
+  {
+    "id": 156,
+    "title": "Tour Guide",
+    "amount": -585,
+    "date": "2025-07-20",
+    "type": "expense",
+    "category": "Travel",
+    "icon": "💸"
+  },
+  {
+    "id": 139,
+    "title": "Decor",
+    "amount": -3300,
+    "date": "2025-07-21",
+    "type": "expense",
+    "category": "Household Items",
+    "icon": "💸"
+  },
+  {
+    "id": 151,
+    "title": "Pizza Night",
+    "amount": -1667,
+    "date": "2025-07-21",
+    "type": "expense",
+    "category": "Dining Out",
+    "icon": "💸"
+  },
+  {
+    "id": 148,
+    "title": "Diesel",
+    "amount": -4711,
+    "date": "2025-07-22",
+    "type": "expense",
+    "category": "Transportation Fuel",
+    "icon": "💸"
+  },
+  {
+    "id": 150,
+    "title": "Prescription",
+    "amount": -1119,
+    "date": "2025-07-24",
+    "type": "expense",
+    "category": "Medical Expenses",
+    "icon": "💸"
+  },
+  {
+    "id": 136,
+    "title": "Vet Visit",
+    "amount": -1032,
+    "date": "2025-07-25",
+    "type": "expense",
+    "category": "Pet Care",
+    "icon": "💸"
+  },
+  {
+    "id": 141,
+    "title": "Vitamins",
+    "amount": -2139,
+    "date": "2025-07-26",
+    "type": "expense",
+    "category": "Health",
+    "icon": "💸"
+  },
+  {
+    "id": 137,
+    "title": "Daily Essentials",
+    "amount": -1160,
+    "date": "2025-07-27",
+    "type": "expense",
+    "category": "Grocery",
+    "icon": "💸"
+  },
+  {
+    "id": 155,
+    "title": "Stationery",
+    "amount": -4916,
+    "date": "2025-07-27",
+    "type": "expense",
+    "category": "Shopping",
+    "icon": "💸"
+  },
+  {
+    "id": 157,
+    "title": "Monthly Salary",
+    "amount": 53784,
+    "date": "2025-08-02",
+    "type": "income",
+    "category": "Salary",
+    "icon": "💰"
+  },
+  {
+    "id": 173,
+    "title": "Unknown Expense",
+    "amount": -1549,
+    "date": "2025-08-04",
+    "type": "expense",
+    "category": "Other",
+    "icon": "💸"
+  },
+  {
+    "id": 176,
+    "title": "Bowling",
+    "amount": -592,
+    "date": "2025-08-04",
+    "type": "expense",
+    "category": "Entertainment",
+    "icon": "💸"
+  },
+  {
+    "id": 162,
+    "title": "New Shirt",
+    "amount": -206,
+    "date": "2025-08-05",
+    "type": "expense",
+    "category": "Clothing",
+    "icon": "💸"
+  },
+  {
+    "id": 165,
+    "title": "Books",
+    "amount": -1061,
+    "date": "2025-08-06",
+    "type": "expense",
+    "category": "Education",
+    "icon": "💸"
+  },
+  {
+    "id": 167,
+    "title": "Doctor Visit",
+    "amount": -484,
+    "date": "2025-08-06",
+    "type": "expense",
+    "category": "Health",
+    "icon": "💸"
+  },
+  {
+    "id": 174,
+    "title": "Public Transport",
+    "amount": -1220,
+    "date": "2025-08-06",
+    "type": "expense",
+    "category": "Public Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 164,
+    "title": "Cable TV",
+    "amount": -1840,
+    "date": "2025-08-11",
+    "type": "expense",
+    "category": "Bills",
+    "icon": "💸"
+  },
+  {
+    "id": 166,
+    "title": "Public Transport",
+    "amount": -4184,
+    "date": "2025-08-15",
+    "type": "expense",
+    "category": "Public Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 168,
+    "title": "Flight Booking",
+    "amount": -2909,
+    "date": "2025-08-15",
+    "type": "expense",
+    "category": "Travel",
+    "icon": "💸"
+  },
+  {
+    "id": 159,
+    "title": "Minor Repair",
+    "amount": -1022,
+    "date": "2025-08-19",
+    "type": "expense",
+    "category": "Home",
+    "icon": "💸"
+  },
+  {
+    "id": 160,
+    "title": "Public Transport",
+    "amount": -3075,
+    "date": "2025-08-19",
+    "type": "expense",
+    "category": "Public Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 171,
+    "title": "Health Insurance",
+    "amount": -3923,
+    "date": "2025-08-19",
+    "type": "expense",
+    "category": "Insurance",
+    "icon": "💸"
+  },
+  {
+    "id": 172,
+    "title": "Lab Test",
+    "amount": -1276,
+    "date": "2025-08-19",
+    "type": "expense",
+    "category": "Medical Expenses",
+    "icon": "💸"
+  },
+  {
+    "id": 158,
+    "title": "Train Ticket",
+    "amount": -2778,
+    "date": "2025-08-23",
+    "type": "expense",
+    "category": "Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 161,
+    "title": "Miscellaneous",
+    "amount": -4584,
+    "date": "2025-08-24",
+    "type": "expense",
+    "category": "Other",
+    "icon": "💸"
+  },
+  {
+    "id": 175,
+    "title": "Gadget",
+    "amount": -562,
+    "date": "2025-08-24",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 169,
+    "title": "Tutorial",
+    "amount": -4617,
+    "date": "2025-08-25",
+    "type": "expense",
+    "category": "Education",
+    "icon": "💸"
+  },
+  {
+    "id": 170,
+    "title": "Restaurant Dinner",
+    "amount": -2210,
+    "date": "2025-08-25",
+    "type": "expense",
+    "category": "Dining Out",
+    "icon": "💸"
+  },
+  {
+    "id": 163,
+    "title": "Restaurant Dinner",
+    "amount": -869,
+    "date": "2025-08-27",
+    "type": "expense",
+    "category": "Dining Out",
+    "icon": "💸"
+  },
+  {
+    "id": 177,
+    "title": "Street Food",
+    "amount": -613,
+    "date": "2025-08-27",
+    "type": "expense",
+    "category": "Food",
+    "icon": "💸"
+  },
+  {
+    "id": 178,
+    "title": "Monthly Salary",
+    "amount": 52902,
+    "date": "2025-09-02",
+    "type": "income",
+    "category": "Salary",
+    "icon": "💰"
+  },
+  {
+    "id": 180,
+    "title": "Video Game",
+    "amount": -4019,
+    "date": "2025-09-03",
+    "type": "expense",
+    "category": "Entertainment",
+    "icon": "💸"
+  },
+  {
+    "id": 188,
+    "title": "Unknown Expense",
+    "amount": -3316,
+    "date": "2025-09-03",
+    "type": "expense",
+    "category": "Other",
+    "icon": "💸"
+  },
+  {
+    "id": 181,
+    "title": "Home Decor",
+    "amount": -241,
+    "date": "2025-09-05",
+    "type": "expense",
+    "category": "Shopping",
+    "icon": "💸"
+  },
+  {
+    "id": 200,
+    "title": "Skill Building Fund",
+    "amount": -977,
+    "date": "2025-09-05",
+    "type": "expense",
+    "category": "Charity / Donations",
+    "icon": "💸"
+  },
+  {
+    "id": 182,
+    "title": "Weekly Groceries",
+    "amount": -1605,
+    "date": "2025-09-06",
+    "type": "expense",
+    "category": "Grocery",
+    "icon": "💸"
+  },
+  {
+    "id": 190,
+    "title": "Hotel Stay",
+    "amount": -1633,
+    "date": "2025-09-06",
+    "type": "expense",
+    "category": "Travel",
+    "icon": "💸"
+  },
+  {
+    "id": 198,
+    "title": "Health Insurance",
+    "amount": -2932,
+    "date": "2025-09-06",
+    "type": "expense",
+    "category": "Insurance",
+    "icon": "💸"
+  },
+  {
+    "id": 194,
+    "title": "Internet Bill",
+    "amount": -4312,
+    "date": "2025-09-09",
+    "type": "expense",
+    "category": "Bills",
+    "icon": "💸"
+  },
+  {
+    "id": 186,
+    "title": "Cat Treat",
+    "amount": -3199,
+    "date": "2025-09-11",
+    "type": "expense",
+    "category": "Pet Care",
+    "icon": "💸"
+  },
+  {
+    "id": 197,
+    "title": "Prescription",
+    "amount": -1557,
+    "date": "2025-09-14",
+    "type": "expense",
+    "category": "Medical Expenses",
+    "icon": "💸"
+  },
+  {
+    "id": 184,
+    "title": "Public Transport",
+    "amount": -1302,
+    "date": "2025-09-15",
+    "type": "expense",
+    "category": "Public Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 185,
+    "title": "Mobile Accessory",
+    "amount": -2092,
+    "date": "2025-09-15",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 201,
+    "title": "Prescription",
+    "amount": -1847,
+    "date": "2025-09-16",
+    "type": "expense",
+    "category": "Medical Expenses",
+    "icon": "💸"
+  },
+  {
+    "id": 189,
+    "title": "Brunch",
+    "amount": -610,
+    "date": "2025-09-17",
+    "type": "expense",
+    "category": "Dining Out",
+    "icon": "💸"
+  },
+  {
+    "id": 192,
+    "title": "Yoga Class",
+    "amount": -4425,
+    "date": "2025-09-17",
+    "type": "expense",
+    "category": "Gym / Fitness",
+    "icon": "💸"
+  },
+  {
+    "id": 179,
+    "title": "Kitchenware",
+    "amount": -409,
+    "date": "2025-09-19",
+    "type": "expense",
+    "category": "Household Items",
+    "icon": "💸"
+  },
+  {
+    "id": 193,
+    "title": "Brunch",
+    "amount": -2382,
+    "date": "2025-09-23",
+    "type": "expense",
+    "category": "Dining Out",
+    "icon": "💸"
+  },
+  {
+    "id": 191,
+    "title": "Home Decor",
+    "amount": -2163,
+    "date": "2025-09-25",
+    "type": "expense",
+    "category": "Shopping",
+    "icon": "💸"
+  },
+  {
+    "id": 195,
+    "title": "Donation",
+    "amount": -3145,
+    "date": "2025-09-25",
+    "type": "expense",
+    "category": "Charity / Donations",
+    "icon": "💸"
+  },
+  {
+    "id": 183,
+    "title": "Public Transport",
+    "amount": -2612,
+    "date": "2025-09-27",
+    "type": "expense",
+    "category": "Public Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 187,
+    "title": "Health Insurance",
+    "amount": -3310,
+    "date": "2025-09-27",
+    "type": "expense",
+    "category": "Insurance",
+    "icon": "💸"
+  },
+  {
+    "id": 196,
+    "title": "Doctor Visit",
+    "amount": -1322,
+    "date": "2025-09-27",
+    "type": "expense",
+    "category": "Health",
+    "icon": "💸"
+  },
+  {
+    "id": 199,
+    "title": "Charger",
+    "amount": -2267,
+    "date": "2025-09-27",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 202,
+    "title": "Monthly Salary",
+    "amount": 54308,
+    "date": "2025-10-02",
+    "type": "income",
+    "category": "Salary",
+    "icon": "💰"
+  },
+  {
+    "id": 208,
+    "title": "Misc Shopping",
+    "amount": -4360,
+    "date": "2025-10-04",
+    "type": "expense",
+    "category": "Shopping",
+    "icon": "💸"
+  },
+  {
+    "id": 209,
+    "title": "Books",
+    "amount": -4879,
+    "date": "2025-10-05",
+    "type": "expense",
+    "category": "Education",
+    "icon": "💸"
+  },
+  {
+    "id": 215,
+    "title": "Mobile Accessory",
+    "amount": -2393,
+    "date": "2025-10-05",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 203,
+    "title": "Miscellaneous",
+    "amount": -4933,
+    "date": "2025-10-08",
+    "type": "expense",
+    "category": "Other",
+    "icon": "💸"
+  },
+  {
+    "id": 217,
+    "title": "CNG",
+    "amount": -953,
+    "date": "2025-10-08",
+    "type": "expense",
+    "category": "Transportation Fuel",
+    "icon": "💸"
+  },
+  {
+    "id": 205,
+    "title": "Train Ticket",
+    "amount": -4600,
+    "date": "2025-10-11",
+    "type": "expense",
+    "category": "Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 214,
+    "title": "Gadget",
+    "amount": -2953,
+    "date": "2025-10-12",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 218,
+    "title": "Daily Essentials",
+    "amount": -217,
+    "date": "2025-10-15",
+    "type": "expense",
+    "category": "Grocery",
+    "icon": "💸"
+  },
+  {
+    "id": 204,
+    "title": "Misc Shopping",
+    "amount": -3989,
+    "date": "2025-10-16",
+    "type": "expense",
+    "category": "Shopping",
+    "icon": "💸"
+  },
+  {
+    "id": 210,
+    "title": "Internet Bill",
+    "amount": -3094,
+    "date": "2025-10-17",
+    "type": "expense",
+    "category": "Bills",
+    "icon": "💸"
+  },
+  {
+    "id": 207,
+    "title": "Car Insurance",
+    "amount": -1279,
+    "date": "2025-10-19",
+    "type": "expense",
+    "category": "Insurance",
+    "icon": "💸"
+  },
+  {
+    "id": 206,
+    "title": "Taxi Ride",
+    "amount": -2898,
+    "date": "2025-10-20",
+    "type": "expense",
+    "category": "Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 216,
+    "title": "Donation",
+    "amount": -2099,
+    "date": "2025-10-23",
+    "type": "expense",
+    "category": "Charity / Donations",
+    "icon": "💸"
+  },
+  {
+    "id": 211,
+    "title": "Skill Building Fund",
+    "amount": -291,
+    "date": "2025-10-25",
+    "type": "expense",
+    "category": "Charity / Donations",
+    "icon": "💸"
+  },
+  {
+    "id": 213,
+    "title": "Dog Food",
+    "amount": -4256,
+    "date": "2025-10-26",
+    "type": "expense",
+    "category": "Pet Care",
+    "icon": "💸"
+  },
+  {
+    "id": 212,
+    "title": "Books",
+    "amount": -2471,
+    "date": "2025-10-27",
+    "type": "expense",
+    "category": "Education",
+    "icon": "💸"
+  },
+  {
+    "id": 219,
+    "title": "Monthly Salary",
+    "amount": 52921,
+    "date": "2025-11-02",
+    "type": "income",
+    "category": "Salary",
+    "icon": "💰"
+  },
+  {
+    "id": 221,
+    "title": "Gadget",
+    "amount": -1572,
+    "date": "2025-11-05",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 233,
+    "title": "Flight Booking",
+    "amount": -669,
+    "date": "2025-11-07",
+    "type": "expense",
+    "category": "Travel",
+    "icon": "💸"
+  },
+  {
+    "id": 238,
+    "title": "Kitchenware",
+    "amount": -4172,
+    "date": "2025-11-07",
+    "type": "expense",
+    "category": "Household Items",
+    "icon": "💸"
+  },
+  {
+    "id": 223,
+    "title": "Rickshaw",
+    "amount": -4357,
+    "date": "2025-11-08",
+    "type": "expense",
+    "category": "Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 235,
+    "title": "Spotify",
+    "amount": -4352,
+    "date": "2025-11-08",
+    "type": "expense",
+    "category": "Subscriptions",
+    "icon": "💸"
+  },
+  {
+    "id": 237,
+    "title": "Vegetables",
+    "amount": -776,
+    "date": "2025-11-08",
+    "type": "expense",
+    "category": "Grocery",
+    "icon": "💸"
+  },
+  {
+    "id": 220,
+    "title": "Electric Bill",
+    "amount": -3532,
+    "date": "2025-11-09",
+    "type": "expense",
+    "category": "Utilities",
+    "icon": "💸"
+  },
+  {
+    "id": 225,
+    "title": "Bus Fare",
+    "amount": -4167,
+    "date": "2025-11-09",
+    "type": "expense",
+    "category": "Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 230,
+    "title": "Cable TV",
+    "amount": -3490,
+    "date": "2025-11-11",
+    "type": "expense",
+    "category": "Bills",
+    "icon": "💸"
+  },
+  {
+    "id": 239,
+    "title": "Mobile Accessory",
+    "amount": -1011,
+    "date": "2025-11-12",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 222,
+    "title": "Prescription",
+    "amount": -2468,
+    "date": "2025-11-19",
+    "type": "expense",
+    "category": "Medical Expenses",
+    "icon": "💸"
+  },
+  {
+    "id": 231,
+    "title": "Doctor Visit",
+    "amount": -4942,
+    "date": "2025-11-19",
+    "type": "expense",
+    "category": "Health",
+    "icon": "💸"
+  },
+  {
+    "id": 224,
+    "title": "Taxi Ride",
+    "amount": -3044,
+    "date": "2025-11-20",
+    "type": "expense",
+    "category": "Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 228,
+    "title": "Sales Shopping",
+    "amount": -917,
+    "date": "2025-11-20",
+    "type": "expense",
+    "category": "Clothing",
+    "icon": "💸"
+  },
+  {
+    "id": 232,
+    "title": "Donation",
+    "amount": -4973,
+    "date": "2025-11-20",
+    "type": "expense",
+    "category": "Charity / Donations",
+    "icon": "💸"
+  },
+  {
+    "id": 226,
+    "title": "Public Transport",
+    "amount": -1646,
+    "date": "2025-11-22",
+    "type": "expense",
+    "category": "Public Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 236,
+    "title": "Health Insurance",
+    "amount": -4614,
+    "date": "2025-11-23",
+    "type": "expense",
+    "category": "Insurance",
+    "icon": "💸"
+  },
+  {
+    "id": 227,
+    "title": "Prescription",
+    "amount": -1316,
+    "date": "2025-11-25",
+    "type": "expense",
+    "category": "Medical Expenses",
+    "icon": "💸"
+  },
+  {
+    "id": 229,
+    "title": "Books",
+    "amount": -4603,
+    "date": "2025-11-27",
+    "type": "expense",
+    "category": "Education",
+    "icon": "💸"
+  },
+  {
+    "id": 234,
+    "title": "Water Bill",
+    "amount": -1930,
+    "date": "2025-11-27",
+    "type": "expense",
+    "category": "Utilities",
+    "icon": "💸"
+  },
+  {
+    "id": 240,
+    "title": "Monthly Salary",
+    "amount": 53971,
+    "date": "2025-12-02",
+    "type": "income",
+    "category": "Salary",
+    "icon": "💰"
+  },
+  {
+    "id": 255,
+    "title": "Kitchenware",
+    "amount": -3251,
+    "date": "2025-12-06",
+    "type": "expense",
+    "category": "Household Items",
+    "icon": "💸"
+  },
+  {
+    "id": 258,
+    "title": "Miscellaneous",
+    "amount": -2210,
+    "date": "2025-12-08",
+    "type": "expense",
+    "category": "Other",
+    "icon": "💸"
+  },
+  {
+    "id": 252,
+    "title": "Winter Coat",
+    "amount": -3294,
+    "date": "2025-12-11",
+    "type": "expense",
+    "category": "Clothing",
+    "icon": "💸"
+  },
+  {
+    "id": 248,
+    "title": "Supermarket Run",
+    "amount": -983,
+    "date": "2025-12-13",
+    "type": "expense",
+    "category": "Grocery",
+    "icon": "💸"
+  },
+  {
+    "id": 256,
+    "title": "Spotify",
+    "amount": -3640,
+    "date": "2025-12-17",
+    "type": "expense",
+    "category": "Subscriptions",
+    "icon": "💸"
+  },
+  {
+    "id": 247,
+    "title": "Unknown Expense",
+    "amount": -3012,
+    "date": "2025-12-19",
+    "type": "expense",
+    "category": "Other",
+    "icon": "💸"
+  },
+  {
+    "id": 249,
+    "title": "Train Ticket",
+    "amount": -4758,
+    "date": "2025-12-19",
+    "type": "expense",
+    "category": "Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 250,
+    "title": "Bus Fare",
+    "amount": -3302,
+    "date": "2025-12-20",
+    "type": "expense",
+    "category": "Transport",
+    "icon": "💸"
+  },
+  {
+    "id": 241,
+    "title": "Checkup Fee",
+    "amount": -1999,
+    "date": "2025-12-21",
+    "type": "expense",
+    "category": "Medical Expenses",
+    "icon": "💸"
+  },
+  {
+    "id": 243,
+    "title": "Kitchenware",
+    "amount": -3936,
+    "date": "2025-12-21",
+    "type": "expense",
+    "category": "Household Items",
+    "icon": "💸"
+  },
+  {
+    "id": 254,
+    "title": "Electric Bill",
+    "amount": -3954,
+    "date": "2025-12-21",
+    "type": "expense",
+    "category": "Utilities",
+    "icon": "💸"
+  },
+  {
+    "id": 244,
+    "title": "Gadget",
+    "amount": -4425,
+    "date": "2025-12-22",
+    "type": "expense",
+    "category": "Electronics",
+    "icon": "💸"
+  },
+  {
+    "id": 245,
+    "title": "Tutorial",
+    "amount": -3997,
+    "date": "2025-12-22",
+    "type": "expense",
+    "category": "Education",
+    "icon": "💸"
+  },
+  {
+    "id": 242,
+    "title": "Water Bill",
+    "amount": -695,
+    "date": "2025-12-23",
+    "type": "expense",
+    "category": "Utilities",
+    "icon": "💸"
+  },
+  {
+    "id": 251,
+    "title": "Donation",
+    "amount": -2387,
+    "date": "2025-12-23",
+    "type": "expense",
+    "category": "Charity / Donations",
+    "icon": "💸"
+  }
+]
