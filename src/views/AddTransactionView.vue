@@ -3,6 +3,9 @@ import { useRouter } from 'vue-router';
 import { useTransactionForm } from '../composables/useTransactionForm';
 import { useTransactions } from '../composables/useTransactions';
 import { useCategories } from '../composables/useCategories';
+import { useToast } from "vue-toastification";
+
+const toast = useToast();
 
 const router = useRouter();
 const { categoryNames } = useCategories();
@@ -36,6 +39,7 @@ const saveTransaction = async () => {
   const success = await saveTransactionApi(transactionData);
   
   if (success) {
+    toast.success('Transaction added successfully');
     router.push('/');
   }
 };

@@ -6,6 +6,9 @@ import { formatCurrency } from '../utils/formatting';
 import TransactionItem from '../components/TransactionItem.vue';
 import StatCard from '../components/StatCard.vue';
 import ConfirmationDialog from '../components/ConfirmationDialog.vue';
+import { useToast } from "vue-toastification";
+
+const toast = useToast();
 
 const { transactions, fetchTransactions, deleteTransaction } = useTransactions();
 const { isDark, toggleTheme } = useTheme();
@@ -19,6 +22,7 @@ const confirmDelete = async () => {
         await deleteTransaction(transactionToDelete.value);
         showDeleteDialog.value = false;
         transactionToDelete.value = null;
+        toast.success('Transaction deleted successfully');
     }
 };
 
